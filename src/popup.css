@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fbf7f1;
+  --ink: #1f3329;
+  --quiet: #5d6d64;
+  --line: #e3d9c8;
+  --chip: #ffffff;
+  --accent: #b34824;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1b2420;
+    --ink: #f1ebe0;
+    --quiet: #a9b5ad;
+    --line: #35423b;
+    --chip: #26322c;
+    --accent: #f0916b;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  width: 340px;
+  margin: 0;
+  padding: 14px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 14px/1.45 system-ui, sans-serif;
+}
+[hidden] { display: none !important; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+#search {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--chip);
+}
+header { display: flex; align-items: center; gap: 6px; margin: 14px 0 10px; }
+.arrow, #date { border: 0; background: none; border-radius: 8px; }
+.arrow { width: 32px; height: 40px; font-size: 24px; line-height: 1; color: var(--quiet); }
+.arrow:hover, #date:hover { background: var(--line); }
+#date { flex: 1; padding: 4px; }
+#label { display: block; min-height: 20px; color: var(--accent); font-size: 13px; }
+#full { display: block; font-size: 19px; font-weight: 650; }
+.names { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.name {
+  padding: 4px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--chip);
+}
+.name:hover { border-color: var(--accent); }
+.name[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.quiet { margin: 10px 0 0; color: var(--quiet); font-size: 12px; text-align: center; }
+h2 { margin: 16px 0 4px; font-size: 13px; font-weight: 650; }
+ol { margin: 0; padding: 0; list-style: none; }
+li { display: flex; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
+li time { flex: 0 0 74px; color: var(--quiet); }
+li .marked { color: var(--accent); font-weight: 650; }
+#write {
+  width: 100%;
+  margin-top: 12px;
+  padding: 9px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+}
+#found { margin-top: 12px; }
+.result { padding: 9px 0; border-top: 1px solid var(--line); }
+.result .dates { margin: 5px 0 0 2px; color: var(--quiet); }

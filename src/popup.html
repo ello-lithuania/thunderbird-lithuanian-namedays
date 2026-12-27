@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Vardadieniai</title>
+    <link rel="stylesheet" href="popup.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <input id="search" type="search" autocomplete="off" spellcheck="false">
+
+    <main id="day">
+      <header>
+        <button id="previous" class="arrow" type="button">‹</button>
+        <button id="date" type="button">
+          <span id="label"></span>
+          <strong id="full"></strong>
+        </button>
+        <button id="next" class="arrow" type="button">›</button>
+      </header>
+      <div id="names" class="names"></div>
+      <p id="hint" class="quiet"></p>
+      <h2 id="upcoming-title"></h2>
+      <ol id="upcoming"></ol>
+      <button id="write" type="button"></button>
+    </main>
+
+    <section id="found" aria-live="polite" hidden></section>
+  </body>
+</html>

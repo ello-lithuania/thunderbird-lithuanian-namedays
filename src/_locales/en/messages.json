@@ -1,0 +1,77 @@
+{
+  "name": {
+    "message": "Lithuanian Name Days for Thunderbird"
+  },
+  "description": {
+    "message": "Shows whose name day it is today in Lithuania, finds the dates of a name and marks the names you choose. Works offline."
+  },
+  "search": {
+    "message": "Find a name"
+  },
+  "today": {
+    "message": "Today"
+  },
+  "tomorrow": {
+    "message": "Tomorrow"
+  },
+  "upcoming": {
+    "message": "Next days"
+  },
+  "none": {
+    "message": "No name days on this day."
+  },
+  "notFound": {
+    "message": "This name is not in the calendar."
+  },
+  "results": {
+    "message": "Dates found"
+  },
+  "previousDay": {
+    "message": "Previous day"
+  },
+  "nextDay": {
+    "message": "Next day"
+  },
+  "backToToday": {
+    "message": "Back to today"
+  },
+  "write": {
+    "message": "Write a greeting"
+  },
+  "writeSubject": {
+    "message": "Happy name day!"
+  },
+  "writeBody": {
+    "message": "Hello,\n\nhappy name day!\n"
+  },
+  "mark": {
+    "message": "Mark $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmark": {
+    "message": "Unmark $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "hint": {
+    "message": "Click a name to mark it. On that day a number appears on the toolbar button."
+  },
+  "moreResults": {
+    "message": "More names match. Type a longer part of the name."
+  },
+  "buttonTitle": {
+    "message": "Name days today: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  }
+}

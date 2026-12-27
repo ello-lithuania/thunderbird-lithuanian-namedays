@@ -1,0 +1,77 @@
+{
+  "name": {
+    "message": "Lietuviški vardadieniai („Thunderbird“)"
+  },
+  "description": {
+    "message": "Rodo, kas šiandien švenčia vardo dieną, suranda vardo datas ir pažymi tavo pasirinktus vardus. Veikia be interneto."
+  },
+  "search": {
+    "message": "Ieškoti vardo"
+  },
+  "today": {
+    "message": "Šiandien"
+  },
+  "tomorrow": {
+    "message": "Rytoj"
+  },
+  "upcoming": {
+    "message": "Artimiausios dienos"
+  },
+  "none": {
+    "message": "Šią dieną vardadienių nėra."
+  },
+  "notFound": {
+    "message": "Tokio vardo kalendoriuje nėra."
+  },
+  "results": {
+    "message": "Rastos datos"
+  },
+  "previousDay": {
+    "message": "Ankstesnė diena"
+  },
+  "nextDay": {
+    "message": "Kita diena"
+  },
+  "backToToday": {
+    "message": "Grįžti į šiandieną"
+  },
+  "write": {
+    "message": "Rašyti sveikinimą"
+  },
+  "writeSubject": {
+    "message": "Su vardo diena!"
+  },
+  "writeBody": {
+    "message": "Sveiki,\n\nsveikinu su vardo diena!\n"
+  },
+  "mark": {
+    "message": "Pažymėti: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmark": {
+    "message": "Nebežymėti: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "hint": {
+    "message": "Paspausk vardą, kad jį pažymėtum. Tą dieną ant mygtuko atsiras skaičius."
+  },
+  "moreResults": {
+    "message": "Tinkamų vardų yra daugiau. Įrašyk ilgesnę vardo dalį."
+  },
+  "buttonTitle": {
+    "message": "Šiandien vardadienį švenčia: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  }
+}
